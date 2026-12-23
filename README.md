@@ -1,4 +1,4 @@
-# RACING AGENT - CEAM
+# RACING AGENT
 
 # Overview
 
